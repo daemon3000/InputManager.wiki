@@ -1,1 +1,6 @@
-Welcome to the InputManager wiki!
+## # Basic
+Installation
+Create an axis
+Create a button
+
+## # Advanced
