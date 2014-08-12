@@ -32,5 +32,5 @@
 		}
 	}
 
-Alternatively you can create a custom input saver and loader by implementing IInputSaver and IInputLoader
+Alternatively you can create a custom input saver and loader by implementing *IInputSaver* and *IInputLoader*.
  
