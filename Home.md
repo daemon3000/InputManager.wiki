@@ -2,5 +2,6 @@
 * [Key Remap](Key Remap)
 * [Save & Load](Save & Load)
 * [Create input configurations at runtime](Runtime Input)
+
 ### Addons
 * [Input Adapter](Input Adapter)
