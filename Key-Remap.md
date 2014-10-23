@@ -55,7 +55,7 @@ The AxisConfiguration class allows you to change any parameter that you can chan
 		}
 	}
 
-	private void HandleKeyScan(KeyCode key, object[] arg)
+	private bool HandleKeyScan(KeyCode key, object[] arg)
 	{
 		string axisName = (string)args[0];
 		bool primary = (bool)args[1];
