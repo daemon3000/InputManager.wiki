@@ -1,4 +1,4 @@
-The _Joystick Mapping_ addon allows you to map any joystick's buttons/axis to Unit key codes/axis. The joystick mappings can be viewed in the _Mapping Explorer_ and used when you create input configurations. The addon ships with mapping wizards only for XBox 360 and PS3 controller clones but you can create your own custom wizards.
+The _Joystick Mapping_ addon allows you to map any joystick's buttons/axis to Unity key codes/axis. The joystick mappings can be viewed in the _Mapping Explorer_ and used when you create input configurations. The addon ships with mapping wizards only for XBox 360 and PS3 controller clones but you can create your own custom wizards.
 
 ## Create a wizard settings file
 This is an XML file that contains a list of all buttons and axis your joystick has. The wizard will run through the list and prompt you to press the correct button/axis on your joystick.
