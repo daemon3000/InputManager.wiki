@@ -5,3 +5,4 @@
 
 ### Addons
 * [Input Adapter](Input Adapter)
+* [Joystick Mapping](Joystick Mapping)
