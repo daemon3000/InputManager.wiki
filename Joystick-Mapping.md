@@ -17,9 +17,11 @@ This is an XML file that contains a list of all buttons and axis your joystick h
 * Run the scene and follow the instruction.
 * Once the mapping wizard is finished you will need to enter a name for the new joystick mapping. The mapping will be saved as an XML file in _YourProjectFolder/JoystickMappings_. You can upload the file on the internet and share it with other people.
 
-## Use the joystick mapping to create input configurations
+## Use the joystick mapping
 To view the new joystick mapping go to _Team Utility/Input Manager_ and select _Open Mapping Explorer_.
 
 ![](http://s20.postimg.org/46w4xtrrx/mapping_explorer.png)
 
-![](http://s20.postimg.org/4mc04l331/input_manager_2.png)
+To convert the new joystick mapping to an input configuration open the advanced editor, go to the _File_ menu and select _Import Joystick Mapping_.
+
+![](http://s20.postimg.org/p2nh66ual/mapping_import.png)
