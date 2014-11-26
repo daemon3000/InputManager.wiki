@@ -9,3 +9,4 @@
 ### Addons
 * [Input Adapter](Input Adapter)
 * [Joystick Mapping](Joystick Mapping)
+* [Standalone Input Module](Standalone Input Module)
