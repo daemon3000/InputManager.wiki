@@ -11,6 +11,8 @@
 
 It is recommended that you have only one _Input Manager_ in your game. Add it in the first scene and enable **Dont Destroy On Load** in the inspector. You should also enable **Ignore Timescale** if you pause the game by setting the timescale to zero.
 
+_Note: The names you'll use for the (Alt)Positive and (Alt)Negative keys are not the same as the ones you would use with the default input manager; they are the names of the [KeyCode](http://docs.unity3d.com/ScriptReference/KeyCode.html) values. The names are case insensitive. For example, instead of **2** you would use **Alpha2**._
+
 ### Using the plugin with the Unity 4.6 UI
 * In order to use the plugin with the new UI introduced in Unity 4.6 you need the **UIInputModules** addon.
 * When you create a new UI canvas make sure you go to the **Team Utility > Input Manager** menu and select **Fix Event System**.
