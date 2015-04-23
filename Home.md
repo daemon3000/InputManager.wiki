@@ -1,6 +1,7 @@
 ### General
 * [Getting Started](Getting Started)
 * [Save Play-Mode Tweaks](Save Play-Mode Tweaks)
+* [Known Issues](Known Issues)
 
 ### Scripting
 * [Key Remap](Key Remap)
