@@ -6,8 +6,8 @@
 
 ### Creating the input configurations
 * Go to the **Team Utility > Input Manager** menu and select **Create Input Manager**.
-* Go to the **Team Utility > Input Manager** menu and select **Open Advanced Editor**. The first time you open the _Advanced Editor_ you will be prompted to overwrite your project's input settings. You can also do it from the **File** menu of the _Advanced Editor_ at a later time.
-* Use the options available in the **Edit** menu of the _Advanced Editor_ to set up your input configurations.
+* Go to the **Team Utility > Input Manager** menu and select **Open Input Editor**. The first time you open the _Input Editor_ you will be prompted to overwrite your project's input settings. You can also do it from the **File** menu of the _Input Editor_ at a later time.
+* Use the options available in the **Edit** menu of the _Input Editor_ to set up your input configurations.
 
 It is recommended that you have only one _Input Manager_ in your game. Add it in the first scene and enable **Dont Destroy On Load** in the inspector. You should also enable **Ignore Timescale** if you pause the game by setting the timescale to zero.
 
