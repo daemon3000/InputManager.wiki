@@ -2,6 +2,7 @@
 * Download or clone the repository. The repository contains a Unity project with the plugin and some examples.
 * Open the Unity project, in the _Project Panel_ select the folder named _InputManager_, right-click on it and select _Export Package_. 
 * Open your game project in Unity and drag the package you just exported to the _Project Panel_ to import it.
+* If you're using an older Unity version and you import the UI input addon you'll get a bunch of errors that originate in the **StandaloneInputModule.cs** script. To fix them, in the _Project Panel_, navigate to _InputManager/Addons/UIInputModules/Resources/ui_input_modules_, open the correct file for your Unity version, copy it's content and overwrite the content of the **StandaloneInputModule.cs**.
 * If your scripts make any calls to the **UnityEngine.Input** class, you need to open the project in _MonoDevelop_ or _Visual Studio_ and replace all calls to **UnityEngine.Input** with calls to **TeamUtility.IO.InputManager**.
 
 ### Creating the input configurations
