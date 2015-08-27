@@ -17,3 +17,5 @@ _Note: The names you'll use for the (Alt)Positive and (Alt)Negative keys are not
 ### Using the plugin with the Unity 4.6 UI
 * In order to use the plugin with the new UI introduced in Unity 4.6 you need the **UIInputModules** addon.
 * When you create a new UI canvas make sure you go to the **Team Utility > Input Manager** menu and select **Use Custom Input Module**.
+
+**If you use a Unity version lower than 4.6 skip the addon and the examples when you import the plugin.**
