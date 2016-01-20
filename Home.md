@@ -4,6 +4,7 @@
 * [Known Issues](Known Issues)
 
 ### Scripting
+* [The API](The API)
 * [Key Remap](Key Remap)
 * [Save & Load](Save & Load)
 * [Create input configurations at runtime](Runtime Input)
