@@ -12,6 +12,6 @@
 It is recommended that you have only one _Input Manager_ in your game. Add it in the first scene and enable **Dont Destroy On Load** in the inspector. You should also enable **Ignore Timescale** if you pause the game by setting the timescale to zero.
 
 ### Using the plugin with UI
-* In order to use the plugin with the UI iyou need the **UI Input Module** addon.
+* In order to use the plugin with the UI you need the **UI Input Module** addon.
 * When you create a new UI canvas make sure you go to the **Luminosity > Input Manager** menu and select **Use Custom Input Module**. This will replace the built-in input module with a custom one.
 * If you don't use the newest version of Unity you should go to the **Luminosity > Input Manager** menu, select **Set Input Module Version** and choose the version that matches your Unity version.
