@@ -7,7 +7,7 @@
 * [The API](The-API)
 * [Key Remap](https://github.com/daemon3000/InputManager/wiki/Key-Remap)
 * [Save & Load](https://github.com/daemon3000/InputManager/wiki/Save-&-Load)
-* [Create input configurations at runtime](https://github.com/daemon3000/InputManager/wiki/Runtime-Input)
+* [Create Input At Runtime](https://github.com/daemon3000/InputManager/wiki/Runtime-Input)
 
 ### Addons
 * [X Input](https://github.com/daemon3000/InputManager/wiki/X-Input)
