@@ -1,33 +1,34 @@
 The *InputManager* class provides the following methods and variables, in addition to the ones provided by Unity's *Input* class:
 
-- **Instance** - Use it to check if a InputManager instance exists in the game or to subscribe to the event handlers
-- **PlayerOneConfiguration** - A reference to the active input configuration used by the InputManager for player one
-- **PlayerTwoConfiguration** - A reference to the active input configuration used by the InputManager for player two
-- **PlayerThreeConfiguration** - A reference to the active input configuration used by the InputManager for player three
-- **PlayerFourConfiguration** - A reference to the active input configuration used by the InputManager for player four
-- **IsScanning** - Use this to check if a scan is already running before starting a new one
-- **AnyInput** - Returns *true* if any button or axis is used
-- **SetRemoteAxisValue** - Allows you to manually set the value of an axis, if the respective axis is of type *RemoteAxis*
-- **SetRemoteButtonValue** - Allows you to manually set the state of a button, if the respective button is of type *RemoteButton*
-- **Reinitialize**
-- **SetInputConfiguration** - Switch to another input configuration
-- **GetInputConfiguration** - Gets a reference to an input configuration
-- **CreateInputConfiguration** - Allows you to create input configurations at runtime
-- **DeleteInputConfiguration** - Allows you to delete input configurations at runtime
-- **GetAxisConfiguration** - Gets a reference to an axis configuration
-- **CreateButton** - Allows you to create axis configurations at runtime
-- **CreateDigitalAxis** - Allows you to create axis configurations at runtime
-- **CreateMouseAxis** - Allows you to create axis configurations at runtime
-- **CreateAnalogAxis** - Allows you to create axis configurations at runtime
-- **CreateAnalogButton** - Allows you to create axis configurations at runtime
-- **CreateRemoteAxis** - Allows you to create axis configurations at runtime
-- **CreateRemoteButton** - Allows you to create axis configurations at runtime
-- **CreateEmptyAxis** - Allows you to create axis configurations at runtime
-- **DeleteAxisConfiguration** - Allows you to delete axis configurations at runtime
-- **StartKeyScan** - Scans for keyboard keys, mouse buttons and joystick buttons
-- **StartMouseAxisScan** - Scans for mouse axes. To change a mouse axis when you get the result from *StartMouseAxisScan* use *AxisConfiguraton.SetMouseAxis*
-- **StartJoystickAxisScan** - Scans for joystick axes. To change a joystick axis when you get the result from *StartJoystickAxisScan* use *AxisConfiguration.SetAnalogAxis*
-- **StartScan** - Scans for multiple input types(keyboard keys, joystick buttons, joystick axes, etc) at the same time
-- **CancelScan**
-- **Save** - Saves the input configurations to a file(XML by default). Create a class that implements *IInputSaver* for custom formats
-- **Load** - Loads input configurations from a file(XML by default). Create a class that implements *IInputLoader* for custom formats
+- **PlayerControlsChanged** - This event is fired when you set a new control scheme for a player.
+- **ControlSchemesChanged** - This event is fired when you re-initialize the _Input Manager_.
+- **Loaded** - This event is fired when you call the **Load** method.
+- **Saved** - This event is fired when you call the **Save** method.
+- **BeforeUpdate** - This event is fired before the _Input Manager_ is updated, at the start of the frame.
+- **AfterUpdate** - This event is fired after the _Input Manager_ is updated, at the start of the frame.
+- **RemoteUpdate** - This event is fired when it's time to update **RemoteAxis* and **RemoteButton** bindings for virtual input.
+- **Exists** - Use it to check if a InputManager instance exists in the game.
+- **IsScanning** - Use this to check if a scan is already running before starting a new one.
+- **PlayerOneControlScheme** - A reference to the active control scheme used by the _Input Manager_ for player one.
+- **PlayerTwoControlScheme** - A reference to the active control scheme used by the _Input Manager_ for player two.
+- **PlayerThreeControlScheme** - A reference to the active control scheme used by the _Input Manager_ for player three.
+- **PlayerFourControlScheme** - A reference to the active control scheme used by the _Input Manager_ for player four.
+- **AnyInput** - Returns *true* if any axis of any active control scheme is receiving input.
+- **SetControlScheme** - Changes the active control scheme.
+- **GetControlScheme** - Returns a reference to the requested control scheme.
+- **GetAction** - Returns a reference to the requested input action.
+- **CreateControlScheme** - Creates a new, empty control scheme.
+- **DeleteControlScheme** - Deletes the specified control scheme. If the speficied control scheme is active for any player then the active control scheme for the respective player will be set to null.
+- **CreateButton** - Creates a new button.
+- **CreateDigitalAxis** - Creates a new digital axis.
+- **CreateMouseAxis** - Creates a new mouse axis.
+- **CreateAnalogButton** - Creates a new analog button.
+- **CreateAnalogAxis** - Creates a new analog axis.
+- **CreateRemoteButton** - Creates a new remote button.
+- **CreateRemoteAxis** - Creates a new remote axis.
+- **CreateEmptyAction** - Creates a new, empty input action.
+- **DeleteAction** - Deletes an input action.
+- **StartInputScan** - Starts a new input scan.
+- **StopInputScan** - If an input scan is in progress it will be stopped.
+- **Save** - Saves the control schemes in an XML file, in Application.persistentDataPath or another file of your choosing.
+- **Load** - Loads the control schemes from an XML file, from Application.persistentDataPath or another file of your choosing.
