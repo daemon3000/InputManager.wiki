@@ -1,22 +1,22 @@
-	private void CreateKeyboardConfiguration()
+	private void CreateKeyboardScheme()
 	{
-		InputManager.CreateInputConfiguration("MyKeyboardConfig");
+		InputManager.CreateControlScheme("MyKeyboardScheme");
 	 
-		InputManager.CreateDigitalAxis("MyKeyboardConfig", "Horizontal", KeyCode.D, KeyCode.A, 3.0f, 3.0f);
-		InputManager.CreateDigitalAxis("MyKeyboardConfig", "Vertical", KeyCode.W, KeyCode.S, 3.0f, 3.0f);
-		InputManager.CreateButton("MyKeyboardConfig", "Jump", KeyCode.Space);
+		InputManager.CreateDigitalAxis("MyKeyboardScheme", "Horizontal", KeyCode.D, KeyCode.A, 3.0f, 3.0f);
+		InputManager.CreateDigitalAxis("MyKeyboardScheme", "Vertical", KeyCode.W, KeyCode.S, 3.0f, 3.0f);
+		InputManager.CreateButton("MyKeyboardScheme", "Jump", KeyCode.Space);
 	 
-		InputManager.SetConfiguration("MyKeyboardConfig");
+		InputManager.SetControlScheme("MyKeyboardScheme", PlayerID.One);
 	}
 	 
 	private void CreateJoystickConfiguration()
 	{
-		InputManager.CreateInputConfiguration("MyJoystickConfig");
-		InputManager.CreateAnalogAxis("MyJoystickConfig", "Horizontal", 0, 0, 1.0f, 0.1f);
-		InputManager.CreateAnalogAxis("MyJoystickConfig", "Vertical", 0, 1, 1.0f, 0.1f);
-		InputManager.CreateButton("MyJoystickConfig", "Jump", KeyCode.JoystickButton0);
+		InputManager.CreateControlScheme("MyJoystickScheme");
+		InputManager.CreateAnalogAxis("MyJoystickScheme", "Horizontal", 0, 0, 1.0f, 0.1f);
+		InputManager.CreateAnalogAxis("MyJoystickScheme", "Vertical", 0, 1, 1.0f, 0.1f);
+		InputManager.CreateButton("MyJoystickScheme", "Jump", KeyCode.JoystickButton0);
 	 
-		InputManager.SetConfiguration("MyJoystickConfig");
+		InputManager.SetControlScheme("MyJoystickScheme", PlayerID.One);
 	}
 
 *InputManager.CreateButton* and *InputManager.CreateDigitalAxis* have overloads that take secondary keys.
