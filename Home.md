@@ -10,7 +10,6 @@
 * [Create input configurations at runtime](https://github.com/daemon3000/InputManager/wiki/Runtime-Input)
 
 ### Addons
-* [Input Adapter](https://github.com/daemon3000/InputManager/wiki/Input-Adapter)
-* [Joystick Mapping](https://github.com/daemon3000/InputManager/wiki/Joystick-Mapping)
-* [Standalone Input Module](https://github.com/daemon3000/InputManager/wiki/Standalone-Input-Module)
+* [X Input](https://github.com/daemon3000/InputManager/wiki/X-Input)
+* [UI Input Module](https://github.com/daemon3000/InputManager/wiki/UI-Input-Module)
 * [Input Events](https://github.com/daemon3000/InputManager/wiki/Input-Events)
