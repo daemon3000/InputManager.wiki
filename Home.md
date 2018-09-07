@@ -6,7 +6,7 @@
 
 ### Scripting
 * [The API](The-API)
-* [Key Remap](https://github.com/daemon3000/InputManager/wiki/Key-Remap)
+* [Key Rebinding](https://github.com/daemon3000/InputManager/wiki/Key-Rebinding)
 * [Save & Load](https://github.com/daemon3000/InputManager/wiki/Save-&-Load)
 * [Create Input At Runtime](https://github.com/daemon3000/InputManager/wiki/Runtime-Input)
 
