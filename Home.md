@@ -2,6 +2,7 @@
 * [Getting Started](https://github.com/daemon3000/InputManager/wiki/Getting-Started)
 * [Your First Control Scheme](https://github.com/daemon3000/InputManager/wiki/Your-First-Control-Scheme)
 * [Save Play-Mode Tweaks](https://github.com/daemon3000/InputManager/wiki/Save-Play-Mode-Tweaks)
+* [Key Names](https://github.com/daemon3000/InputManager/wiki/Key-Names)
 * [Known Issues](https://github.com/daemon3000/InputManager/wiki/Known-Issues)
 
 ### Scripting
