@@ -39,3 +39,16 @@ This adapter uses the **Universal Windows Platform** libraries for gamepad input
 * DPad Snap - If enabled, the DPad axis will snap to neutral when you switch direction.
 * Ignore Timescale - If enabled, the DPad axes will be simulated using unscaled delta time. Generally you want this to be true otherwise your axes will stop updating when you pause the game.
 
+# Generic Gamepad Adapter
+This adapter is intended as a generic solution for mapping gamepad input to the standard layout and will work on any platform(because it uses Unity’s input system under the hood). Unlike the other adapters this one doesn’t support vibration(trying to set the vibration from a script will not throw an error but it won’t have any effect).
+## Installation
+Simply select your input manager game-object and add the **GenericGamepadAdapter** component.
+## Properties
+* Gamepad Profile - The gamepad profile contains all the mappings from the gamepad layout to the standard layout. The profile can be changed at runtime from a script so it is possible to write a script that selects a profile based on platform or gamepad name and assigns it to the adapter.
+* Joystick Check Frequency(in seconds) - The adapter needs to check periodically if gamepads have been connected or disconnected. This value controls the frequency of those checks. By default it will do it once every second.
+* Trigger Gravity - The speed at which the simulated trigger axis falls towards neutral.
+* Trigger Sensitivity - The speed at which the simulated trigger axis moves towards positive or negative value.
+* DPad Gravity - The speed at which the simulated DPad axis falls towards neutral.
+* DPad Sensitivity - The speed at which the simulated DPad axis moves towards positive or negative value.
+* DPad Snap - If enabled, the DPad axis will snap to neutral when you switch direction.
+* Ignore Timescale - If enabled, the DPad axes will be simulated using unscaled delta time. Generally you want this to be true otherwise your axes will stop updating when you pause the game.
