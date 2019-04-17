@@ -1,0 +1,1 @@
+For Xbox controller support use [XInputDotNetAdapter](https://github.com/daemon3000/InputManager/wiki/Gamepad-Support) or [UWPGamepadAdapter](https://github.com/daemon3000/InputManager/wiki/Gamepad-Support).
