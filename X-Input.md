@@ -1,1 +1,1 @@
-Work In Progress
+For more information read the [Gamepad Support](https://github.com/daemon3000/InputManager/wiki/Gamepad-Support) page.
