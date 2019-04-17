@@ -84,3 +84,15 @@ Gamepad profiles store the mappings from a specific gamepad’s layout to the st
 * Right Trigger Axis - Mapping for right trigger axis. Only if Trigger Type is set to Axis.
 * DPad X Axis - Mapping for DPad X axis. Only if DPad Type is set to Axis.
 * DPad Y Axis - Mapping for DPad Y axis. Only if DPad Type is set to Axis.
+
+# Custom Gamepad Adapter
+If you need to create a custom gamepad adapter start by creating a new component that implements the **IGamepadStateAdapter** and in **Awake** or **Start** assign your custom adapter to **GamepadState.Adapter**. Look at the existing adapters for more implementation details.
+
+	if(GamepadState.Adapter == null)
+	{
+		GamepadState.Adapter = this;
+	}
+	else
+	{
+		Debug.LogWarning("You shouldn't have more than one gamepad adapters in the scene");
+	}
