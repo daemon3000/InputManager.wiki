@@ -6,6 +6,10 @@
 * [Key Names](https://github.com/daemon3000/InputManager/wiki/Key-Names)
 * [Known Issues](https://github.com/daemon3000/InputManager/wiki/Known-Issues)
 
+### Gamepads
+* [Xbox](https://github.com/daemon3000/InputManager/wiki/Xbox-Gamepad)
+* [Playstation 4](https://github.com/daemon3000/InputManager/wiki/Playstation-4-Gamepad)
+
 ### Scripting
 * [The API](The-API)
 * [Key Rebinding](https://github.com/daemon3000/InputManager/wiki/Key-Rebinding)
