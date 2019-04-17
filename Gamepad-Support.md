@@ -85,6 +85,9 @@ Gamepad profiles store the mappings from a specific gamepad’s layout to the st
 * DPad X Axis - Mapping for DPad X axis. Only if DPad Type is set to Axis.
 * DPad Y Axis - Mapping for DPad Y axis. Only if DPad Type is set to Axis.
 
+## Testing
+To test your gamepad profiles you can use the example scene from _"Assets/InputManager/Examples/07 - Generic Gamepad Adapter/Scenes"_. You just need to select the **input_manager** game-object and replace the gamepad profile in the **GenericGamepadStateAdapter** component.
+
 # Custom Gamepad Adapter
 If you need to create a custom gamepad adapter start by creating a new component that implements the **IGamepadStateAdapter** and in **Awake** or **Start** assign your custom adapter to **GamepadState.Adapter**. Look at the existing adapters for more implementation details.
 
