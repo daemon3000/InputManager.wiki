@@ -1,1 +1,3 @@
-For Xbox controller support use [XInputDotNetAdapter](https://github.com/daemon3000/InputManager/wiki/Gamepad-Support) or [UWPGamepadAdapter](https://github.com/daemon3000/InputManager/wiki/Gamepad-Support).
+If your target platform is Windows use [XInputDotNetAdapter](https://github.com/daemon3000/InputManager/wiki/Gamepad-Support) or [UWPGamepadAdapter](https://github.com/daemon3000/InputManager/wiki/Gamepad-Support).
+
+For any other platform use [GenericGamepadStateAdapter](https://github.com/daemon3000/InputManager/wiki/Gamepad-Support). You can find some example Xbox 360 gamepad profiles in "Assets/InputManager/Examples/Common/GamepadProfiles".
