@@ -15,3 +15,14 @@ The standard layout is modeled after the Xbox controller and contains the follow
 
 All these values are available in the input editor if you set the binding type to **Gamepad Button**, **Gamepad Analog Button** or **Gamepad Axis**.
 
+# XInputDotNet Gamepad Adapter
+This adapter uses the **XInput** library for gamepad input instead of Unity’s input system. The advantage of this adapter is that you will support any **XInput** compatible gamepad(including Xbox 360 and Xbox One controllers) and you have access to the vibration feature of these gamepads. **This adapter is available only in Standalone Windows builds.**
+## Installation
+Make sure you imported the **XInput** addon. It should be in _“Assets/InputManager/Addons/XInput”_.
+Select your input manager game-object and add the **XInputDotNetAdapter** component.
+Go to _“Project Settings -> Player -> Other Settings -> Scripting Define Symbols”_ and add the **ENABLE_X_INPUT** symbol. The adapter will not work if you skip this step.
+## Properties
+* DPad Gravity - The speed at which the simulated DPad axis falls towards neutral.
+* DPad Sensitivity - The speed at which the simulated DPad axis moves towards positive or negative value.
+* DPad Snap - If enabled, the DPad axis will snap to neutral when you switch direction.
+* Ignore Timescale - If enabled, the DPad axes will be simulated using unscaled delta time. Generally you want this to be true otherwise your axes will stop updating when you pause the game.
