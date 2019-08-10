@@ -1,4 +1,4 @@
-**The information on this page is also available as a tutorial video.**
+**The information on this page is also available as a video tutorial.**
 
 [![Unity - Custom Input Manager Setup Tutorial](https://i.imgur.com/8axnwkG.png)](https://www.youtube.com/watch?v=F_ZIxBPU3Vs)
 
