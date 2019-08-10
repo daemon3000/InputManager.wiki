@@ -1,6 +1,6 @@
 **The information on this page is also available as a tutorial video.**
 
-[![Unity - Custom Input Manager Setup Tutorial](https://img.youtube.com/vi/F_ZIxBPU3Vs/0.jpg)](https://www.youtube.com/watch?v=F_ZIxBPU3Vs)
+[![Unity - Custom Input Manager Setup Tutorial](https://i.imgur.com/8axnwkG.png)](https://www.youtube.com/watch?v=F_ZIxBPU3Vs)
 
 ###  Importing the plugin
 * Download or clone the repository. The repository contains a Unity project with the plugin and some examples.
