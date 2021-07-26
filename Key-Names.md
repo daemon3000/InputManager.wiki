@@ -100,6 +100,7 @@
 * KeyCode.Quote - "'"
 * KeyCode.Comma - ","
 * KeyCode.Minus - "-"
+* KeyCode.CapsLock- "caps lock"
 * KeyCode.JoystickButton0 - "joystick button 0"
 * KeyCode.JoystickButton1 - "joystick button 1"
 * KeyCode.JoystickButton2 - "joystick button 2"
